@@ -69,26 +69,27 @@
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <b>🔹 NexusOps</b>
-      <p>
-        Incident management platform with alerting,
-        team collaboration and AI-assisted investigation.
-      </p>
+    <td width="50%" valign="middle" align="center">
       <a href="https://github.com/NguyenBao0305/Nexusops-portfolio">
-        <img src="https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Repository"/>
+        <img src="./assets/nexusops-pixel.gif" width="100%" alt="NexusOps — Pixel Incident Response"/>
       </a>
     </td>
-    <td width="50%" valign="top">
-      <b>⚙️ Backend Developer · Team of 3</b>
+    <td width="50%" valign="middle">
+      <b>Backend Developer</b>
       <p>
-        Built the full backend, including authentication,
-        incident workflows, database and Gemini integration.
+        Built the full backend for alerting, incident workflows
+        and AI-assisted investigation.
       </p>
-      <img src="https://img.shields.io/badge/Java_21-E76F00?style=flat-square" alt="Java 21"/>
-      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square" alt="Spring Boot"/>
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square" alt="PostgreSQL"/>
-      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square" alt="Gemini"/>
+      <p>
+        <img src="https://img.shields.io/badge/Java_21-E76F00?style=flat-square" alt="Java 21"/>
+        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square" alt="Spring Boot"/>
+        <br/>
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square" alt="PostgreSQL"/>
+        <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square" alt="Gemini"/>
+      </p>
+      <a href="https://github.com/NguyenBao0305/Nexusops-portfolio">
+        <b>View repository →</b>
+      </a>
     </td>
   </tr>
 </table>
