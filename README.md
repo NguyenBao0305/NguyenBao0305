@@ -69,43 +69,26 @@
 
 <table width="100%">
   <tr>
-    <td valign="top">
-      <h3>
-        <a href="https://github.com/NguyenBao0305/Nexusops-portfolio">
-          NexusOps — Incident Response Platform
-        </a>
-      </h3>
+    <td width="50%" valign="top">
+      <b>🔹 NexusOps</b>
       <p>
-        <strong>Backend Developer</strong> &nbsp;·&nbsp; Team of 3
+        Incident management platform with alerting,
+        team collaboration and AI-assisted investigation.
       </p>
+      <a href="https://github.com/NguyenBao0305/Nexusops-portfolio">
+        <img src="https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Repository"/>
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <b>⚙️ Backend Developer · Team of 3</b>
       <p>
-        Built the complete backend for an incident response workspace,
-        covering alert ingestion, responder assignment, escalation,
-        team collaboration, and post-incident reviews.
+        Built the full backend, including authentication,
+        incident workflows, database and Gemini integration.
       </p>
-      <ul>
-        <li>
-          Implemented JWT authentication, role-based access control,
-          and incident-level permissions.
-        </li>
-        <li>
-          Designed PostgreSQL schemas and Flyway migrations with
-          transactional updates, idempotency, and concurrency checks.
-        </li>
-        <li>
-          Integrated Gemini through Spring AI and pgvector for
-          document retrieval and incident investigations with validated citations.
-        </li>
-      </ul>
-      <p>
-        <code>Java 21</code>
-        <code>Spring Boot</code>
-        <code>PostgreSQL</code>
-        <code>Spring AI</code>
-        <code>pgvector</code>
-        <code>Maven</code>
-        <code>Docker</code>
-      </p>
+      <img src="https://img.shields.io/badge/Java_21-E76F00?style=flat-square" alt="Java 21"/>
+      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square" alt="Spring Boot"/>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square" alt="PostgreSQL"/>
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square" alt="Gemini"/>
     </td>
   </tr>
 </table>
