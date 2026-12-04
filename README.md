@@ -92,6 +92,31 @@
       </a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="middle" align="center">
+      <a href="https://github.com/NguyenBao0305/smart-e-mobility-hub-portfolio">
+        <img src="./assets/semhub-pixel.gif" width="100%" alt="Smart E-Mobility Hub — Pixel EV charging station"/>
+      </a>
+    </td>
+    <td width="50%" valign="middle">
+      <b>Smart E-Mobility Hub</b><br/>
+      <b>Backend Developer · Team Project</b>
+      <p>
+        Built Spring Boot APIs for hub, vehicle, charger, and account administration.
+        Used PostgreSQL row locks and GiST exclusion constraints to prevent overlapping resource allocations.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Java-E76F00?style=flat-square" alt="Java"/>
+        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square" alt="Spring Boot"/>
+        <br/>
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square" alt="PostgreSQL"/>
+        <img src="https://img.shields.io/badge/Flyway-CC0200?style=flat-square" alt="Flyway"/>
+      </p>
+      <a href="https://github.com/NguyenBao0305/smart-e-mobility-hub-portfolio">
+        <b>View repository →</b>
+      </a>
+    </td>
+  </tr>
 </table>
 
 ---
